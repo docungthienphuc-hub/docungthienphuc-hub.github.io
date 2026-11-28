@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://docungthienphuc-hub.github.io/sitemap.xml
