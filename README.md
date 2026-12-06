@@ -1,5 +1,8 @@
-# Hệ Sinh Thái Chuyên Khảo Văn Hóa Nghi Lễ Cổ Truyền — Đồ Cúng Thiên Phúc
+# Kho Tư Liệu Nghi Lễ Việt Nam & Hệ Sinh Thái Đồ Cúng Thiên Phúc
 
-- **Trang chủ chính thức (70% Core Brand Hub):** [Đồ Cúng Thiên Phúc](https://docungthienphuc.com/)
-- **Danh mục 18 Mâm Cúng Trọn Gói (30% Commercial Services):** [Bảng giá mâm cúng trọn gói](https://docungthienphuc.com/mam-cung)
-- **Pháp nhân:** CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (`MST: 0317454404`) — Hotline/Zalo: `07879.333.69` / `0911.845.843`
+- **Trang chủ chính thức:** [https://docungthienphuc.com/](https://docungthienphuc.com/) (`MST: 0317454404` — 34 Trần Bá Giao, P. An Nhơn, TP.HCM)
+- **Bảng giá & hệ thống 18 mâm cúng trọn gói:** [https://docungthienphuc.com/do-cung](https://docungthienphuc.com/do-cung)
+- **Danh mục 18 nghi lễ:** [https://docungthienphuc.com/mam-cung](https://docungthienphuc.com/mam-cung)
+- **Trang tổng hợp GitHub Pages:** [https://docungthienphuc-hub.github.io/](https://docungthienphuc-hub.github.io/) ([sitemap.xml](https://docungthienphuc-hub.github.io/sitemap.xml) · [feed.xml](https://docungthienphuc-hub.github.io/feed.xml))
+- **Blogger DR94:** [https://docungthienphuc.blogspot.com/](https://docungthienphuc.blogspot.com/)
+- **YouTube chính thức:** [https://www.youtube.com/@docungthienphuc](https://www.youtube.com/@docungthienphuc)
